@@ -44,7 +44,7 @@ window.enviarDatos = function() {
           resultadoDiv.innerHTML = "<p style='color: red;'>Error al obtener datos transformados.</p>";
           return;
       }
-
+// jdnijmidmidjnouidio
       const consumo = transformados.prediccion_consumo;
       const consumoFormateado = consumo.toFixed(2) + " kWh";
       let precioMedioKWh = 0;
